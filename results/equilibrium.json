@@ -1,0 +1,63 @@
+{
+  "seed": 11,
+  "node_widths": [
+    2,
+    1,
+    2,
+    1,
+    2,
+    1,
+    1,
+    2,
+    1
+  ],
+  "directed_blocks": 36,
+  "trainable_weights": 82,
+  "weight_row_norm": 0.6499999999999999,
+  "linear_residual_inf": 1.1102230246251565e-16,
+  "schur_agreement_inf": 2.0816681711721685e-17,
+  "nonlinear_iterations": 18,
+  "nonlinear_residual_inf": 1.1511624986582092e-13,
+  "nonlinear_error_bound_inf": 3.289035710452025e-13,
+  "central_difference_step": 1e-05,
+  "weights_gradient_max_error": 1.0341881431091826e-11,
+  "drive_gradient_max_error": 3.7398140140254554e-11,
+  "walks": [
+    {
+      "maximum_edges": 0,
+      "adjoint_error_l1": 0.5345322518951011,
+      "tail_bound_l1": 4.949844062168107
+    },
+    {
+      "maximum_edges": 1,
+      "adjoint_error_l1": 0.10033993938083041,
+      "tail_bound_l1": 3.1913649910301487
+    },
+    {
+      "maximum_edges": 2,
+      "adjoint_error_l1": 0.014153300127774299,
+      "tail_bound_l1": 2.0576022957603555
+    },
+    {
+      "maximum_edges": 4,
+      "adjoint_error_l1": 0.0006414835052331446,
+      "tail_bound_l1": 0.8553253707277092
+    },
+    {
+      "maximum_edges": 8,
+      "adjoint_error_l1": 1.626902920948527e-06,
+      "tail_bound_l1": 0.1477988964141326
+    },
+    {
+      "maximum_edges": 16,
+      "adjoint_error_l1": 8.222066636472819e-12,
+      "tail_bound_l1": 0.004413172113480131
+    }
+  ],
+  "full_state_weight_recovery": {
+    "training_inputs": 48,
+    "held_out_inputs": 24,
+    "max_weight_error": 1.5451528945220616e-13,
+    "test_state_rmse": 4.946557344122714e-14
+  }
+}
